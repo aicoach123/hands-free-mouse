@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# MediaPipe model (large binary, download via start.sh)
+*.task
+
+# Screenshots saved by the app
+ar_drawing_*.png
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code internal
+.claude/
+
+# macOS
+.DS_Store
